@@ -1,0 +1,22 @@
+Descrição do projeto
+=====================
+
+Analise do data set Plant Village para TCC do curso estatística para ciência de dados PUC Minas
+
+Conjunto de dados
+================
+- Plant Village (https://www.kaggle.com/datasets/mohitsingh1804/plantvillage?select=PlantVillage)
+
+```
+curl -L -o plantvillage.zip https://www.kaggle.com/api/v1/datasets/download/mohitsingh1804/plantvillage
+unzip plantvillage.zip
+mv PlantVillage data/
+```
+
+Ambiente python (Conda)
+===========
+```
+conda create --name tcc_puc
+conda activate tcc_puc
+conda install -y matplotlib scipy numpy scikit-learn pandas scikit-image tensorflow keras pypickle
+``
